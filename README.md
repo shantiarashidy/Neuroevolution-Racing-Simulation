@@ -1,5 +1,3 @@
-# Neuroevolution-Racing-Simulation
-A 2D racing simulation where autonomous cars learn to navigate a track using neural networks and genetic algorithms, featuring real-time neural network visualization.
 # Neuroevolution Racer
 
 A 2D racing simulation that demonstrates neuroevolution using neural networks and genetic algorithms.
@@ -24,8 +22,6 @@ The simulation also provides a real-time visualization of the neural network, in
 - Pygame
 
 ## Neural Network Architecture
-
-The network consists of three layers:
 
 | Layer | Neurons | Description |
 |---|---:|---|
@@ -57,8 +53,8 @@ This process repeats until the simulation is stopped.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/neuroevolution-racer.git
-cd neuroevolution-racer
+git clone https://github.com/shantiarashidy/Neuroevolution-Racing-Simulation.git
+cd Neuroevolution-Racing-Simulation
 ```
 
 Install the dependencies:
